@@ -28,7 +28,7 @@
 <dialog id="publishDialog" class="dialog publish-dialog">
   <button class="close" data-close="publishDialog" aria-label="Închide">×</button>
   <p class="eyebrow">CONTRIBUIE LA STIRI24</p><h2>Publică o știre</h2>
-  <p class="muted small">Nu ai nevoie de cont. Completează formularul; propunerea se descarcă pe dispozitiv și trebuie trimisă administratorului pentru verificare.</p>
+  <p class="muted small">Nu ai nevoie de cont. Completează formularul pentru a trimite știrea direct spre publicare.</p>
   <form id="publishForm">
     <label>Nume de utilizator<input name="author" maxlength="32" required placeholder="Ex.: Alex24"></label>
     <label>Titlul știrii<input name="title" maxlength="110" required placeholder="Titlul articolului"></label>
@@ -37,7 +37,7 @@
     <label>Imagini (maximum 3)<input id="images" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
     <p class="muted small">Alege doar imagini pe care ai dreptul să le publici. Fișierele mari pot face propunerea greu de trimis.</p>
     <p id="formError" class="error" role="alert"></p>
-    <button class="submit-button" type="submit">Descarcă propunerea</button>
+    <button class="submit-button" id="publishButton" type="submit">Publică știrea</button>
   </form>
 </dialog>
 <script src="app.js"></script>

@@ -27,3 +27,9 @@ Imaginile atașate de formular sunt incluse ca data URLs în fișierul JSON. Pen
 Un site GitHub Pages este static. JavaScript-ul din browserul vizitatorului nu poate scrie în repository. GitHub nu oferă un endpoint public prin care oricine, fără autentificare, să creeze în siguranță fișiere sau să pornească workflow-uri în repository. Un token GitHub pus în codul paginii ar fi public și ar compromite repository-ul.
 
 Prin urmare, **publicare complet automată, anonimă și exclusiv GitHub nu este posibilă** doar cu GitHub Pages și GitHub Actions. Această versiune păstrează găzduirea și stocarea articolelor pe GitHub și acceptă propuneri fără cont, dar administratorul trebuie să le introducă în repository. Pentru trimitere automată anonimă ar fi necesar un endpoint backend separat.
+
+
+## Conectare la Cloudflare
+Versiunea actualizată trimite formularul către `https://stiri24.splatoonluis.workers.dev/publish`.
+Worker-ul trebuie să fie configurat cu `GITHUB_OWNER=splatoonluis-alt`, `GITHUB_REPO=Stiri24`, `GITHUB_BRANCH=main`, `ALLOWED_ORIGIN=https://splatoonluis-alt.github.io` și `GITHUB_TOKEN` ca Secret cu permisiunea Contents: Read and write.
+Înainte de lansare publică, adaugă protecție anti-spam (de exemplu Turnstile/rate limiting). CORS nu împiedică apelurile directe din scripturi automate.

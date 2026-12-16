@@ -7,7 +7,7 @@
 </head>
 <body>
 <header class="topbar">
-  <a class="brand" href="#" aria-label="Stiri24">ȘTIRI<span>24</span></a>
+  <a class="brand" href="#" aria-label="Stiri24">ȘTIRI<span>23</span></a>
   <nav id="filters" aria-label="Categorii">
     <button class="filter active" data-category="Toate">Toate</button>
     <button class="filter" data-category="Sport">Sport</button>
@@ -27,12 +27,12 @@
 <dialog id="articleDialog" class="dialog"><button class="close" data-close="articleDialog" aria-label="Închide">×</button><article id="articleDetail"></article></dialog>
 <dialog id="publishDialog" class="dialog publish-dialog">
   <button class="close" data-close="publishDialog" aria-label="Închide">×</button>
-  <p class="eyebrow">CONTRIBUIE LA STIRI24</p><h2>Publică o știre</h2>
-  <p class="muted small">Nu ai nevoie de cont. Completează formularul pentru a trimite știrea direct spre publicare.</p>
+  <p class="eyebrow"></p><h2>Publică o știre</h2>
+  <p class="muted small"></p>
   <form id="publishForm">
     <label>Nume de utilizator<input name="author" maxlength="32" required placeholder="Ex.: Alex24"></label>
     <label>Titlul știrii<input name="title" maxlength="110" required placeholder="Titlul articolului"></label>
-    <label>Categoria<select name="category" required><option value="Știri">Știri</option><option value="Sport">Sport</option><option value="Poliție">Poliție</option></select></label>
+    <label>Categoria<select name="category" required><option value="Știri">Știri</option><option value="Sport">Sport</option><option value="Poliție">Politica</option></select></label>
     <label>Textul știrii<textarea name="body" rows="8" maxlength="12000" required placeholder="Scrie informațiile verificate..."></textarea></label>
     <label>Imagini (maximum 3)<input id="images" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
     <p class="muted small">Alege doar imagini pe care ai dreptul să le publici. Fișierele mari pot face propunerea greu de trimis.</p>

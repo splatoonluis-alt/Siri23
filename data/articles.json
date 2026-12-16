@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "d5c2ec7b-89e5-4960-a7bd-e64becad35de",
+    "title": "Stire test de upload imagine si text #4",
+    "category": "Știri",
+    "author": "Admin",
+    "date": "2026-12-16T15:10:25.023Z",
+    "body": "stire de test pentru upload de imagini pe server cloudfare si github",
+    "images": [
+      "images/5140bdc2-3843-434e-afe7-1396993b7447-1.png"
+    ],
+    "publishedAt": 1797433825023
+  }
+]
